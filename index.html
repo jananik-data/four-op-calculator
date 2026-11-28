@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Four-Operation Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <main class="card">
+        <h1>🧮 Calculator</h1>
+        <p class="subtitle">Four-Operation Calculator</p>
+
+        <div class="inputs">
+          <label for="a">First Number</label>
+          <input id="a" type="number" step="any" placeholder="e.g. 20" />
+
+          <label for="b">Second Number</label>
+          <input id="b" type="number" step="any" placeholder="e.g. 10" />
+        </div>
+
+        <div id="operations">
+          <button class="btn btn-add"      data-op="+">➕ Add</button>
+          <button class="btn btn-subtract" data-op="-">➖ Subtract</button>
+          <button class="btn btn-multiply" data-op="*">✖️ Multiply</button>
+          <button class="btn btn-divide"   data-op="/">➗ Divide</button>
+        </div>
+
+        <div id="result-box" aria-live="polite" role="status">
+          <p id="result"></p>
+        </div>
+
+        <button id="clear-btn" class="btn btn-clear">🔄 Clear</button>
+      </main>
+    </div>
+  </body>
+</html>
